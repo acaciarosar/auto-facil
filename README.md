@@ -94,7 +94,8 @@ O cliente visualiza o resumo do agendamento e escolhe a opção N para cancelar.
 
 ### 9. Vídeo de demonstração
 
-**Link:** [INSERIR LINK AQUI]
+[Assista à demonstração do Auto Fácil no YouTube](https://youtu.be/mQDtclKLtwY)
+
 
 ---
 
